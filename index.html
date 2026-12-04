@@ -1,0 +1,1057 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一吊探花｜岭南古巷里的烟火食单与城市漫游</title>
+<meta name="description" content="一吊探花，一处由老巷食铺生长出的城市味觉品牌，记录岭南街巷的烟火食单、时令手作与城市漫游路线，让每一次到访都像探花一样值得回味。">
+<meta name="keywords" content="一吊探花,岭南美食,巷子食单,时令手作,城市漫游,老街味道">
+<meta name="author" content="一吊探花品牌团队">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.yidiaotanhua.example/">
+<meta property="og:title" content="一吊探花｜岭南古巷里的烟火食单与城市漫游">
+<meta property="og:description" content="一吊探花，用一吊铜钱的诚意，探尽岭南街巷的好味道。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "一吊探花",
+  "description": "以岭南街巷为灵感的城市味觉品牌，主营时令手作食单、巷子茶点与城市漫游路线策划。",
+  "slogan": "一吊铜钱，探尽好味",
+  "foundingDate": "2018",
+  "areaServed": "华南地区",
+  "url": "https://www.yidiaotanhua.example/",
+  "sameAs": ["https://www.yidiaotanhua.example/story"]
+}
+</script>
+<style>
+:root{
+  --ink:#1d2733;
+  --ink-soft:#41505f;
+  --paper:#f4f6f4;
+  --paper-2:#e8ede8;
+  --brand:#0f6b5c;
+  --brand-light:#15917c;
+  --brand-deep:#08463d;
+  --gold:#c0872f;
+  --gold-soft:#e6c98f;
+  --line:rgba(29,39,51,.14);
+  --shadow:0 14px 40px rgba(8,70,61,.14);
+  --radius:18px;
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(1200px 600px at 110% -10%, rgba(21,145,124,.16), transparent 60%),
+    radial-gradient(900px 500px at -10% 10%, rgba(192,135,47,.14), transparent 55%),
+    var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--brand-light);}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+h1{font-size:clamp(1.75rem,4.2vw,3rem);}
+h2{font-size:clamp(1.4rem,2.6vw,2.1rem);}
+h3{font-size:clamp(1.1rem,1.7vw,1.35rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto;}
+.section{padding:clamp(2.6rem,6vw,5rem) 0;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.8rem;letter-spacing:.22em;color:var(--brand);
+  text-transform:uppercase;font-weight:700;margin-bottom:.9rem;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--gold);border-radius:2px;}
+
+/* 顶栏 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(14px);
+  background:rgba(244,246,244,.86);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.65rem;font-weight:800;font-size:1.06rem;letter-spacing:.04em;color:var(--brand-deep);}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand) 0%,var(--brand-deep) 70%);
+  color:#fdfaf3;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(8,70,61,.28);
+}
+.nav-links{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;align-items:center;}
+.nav-links a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;
+  color:var(--ink-soft);font-weight:600;transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:rgba(15,107,92,.1);color:var(--brand-deep);}
+.nav-cta{
+  background:var(--brand);color:#fdfaf3!important;border-radius:999px;
+  padding:.55rem 1.1rem!important;font-weight:700;
+  box-shadow:0 8px 20px rgba(15,107,92,.26);
+}
+.nav-cta:hover{background:var(--brand-light);}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;
+  background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* Hero */
+.hero{padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.4rem);position:relative;overflow:hidden;}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.14rem);color:var(--ink-soft);max-width:34em;}
+.hero-tag{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand);
+  border-radius:999px;padding:.32rem .9rem;font-size:.82rem;font-weight:700;letter-spacing:.08em;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;
+  padding:.75rem 1.5rem;font-weight:700;font-size:.96rem;border:1px solid transparent;
+  cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fdfaf3;box-shadow:0 12px 26px rgba(15,107,92,.26);}
+.btn-primary:hover{background:var(--brand-light);transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);color:var(--brand-deep);}
+.hero-figure{position:relative;}
+.hero-figure img{
+  border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-14px;bottom:-18px;background:#fff;border-radius:16px;
+  padding:.85rem 1.1rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  display:flex;align-items:center;gap:.7rem;max-width:82%;
+}
+.hero-badge b{color:var(--brand-deep);font-size:1.15rem;}
+.hero-badge small{display:block;color:var(--ink-soft);font-size:.78rem;line-height:1.4;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line);}
+.hero-stats div b{display:block;font-size:1.35rem;color:var(--brand-deep);}
+.hero-stats div span{font-size:.84rem;color:var(--ink-soft);}
+
+/* 通用卡片网格 */
+.grid{display:grid;gap:1.4rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  position:relative;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(15,107,92,.3);}
+.card h3{margin-bottom:.4rem;}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0;}
+.card-num{font-family:Georgia,serif;font-size:1.6rem;color:var(--gold);font-weight:700;line-height:1;}
+
+/* 食单筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.5rem 1.15rem;
+  font-size:.9rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fdfaf3;box-shadow:0 8px 18px rgba(15,107,92,.24);}
+.dish{display:flex;flex-direction:column;overflow:hidden;padding:0;}
+.dish img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+.dish:hover img{transform:scale(1.05);}
+.dish-body{padding:1.2rem 1.3rem 1.4rem;}
+.dish-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--gold);font-weight:700;letter-spacing:.06em;margin-bottom:.5rem;}
+.dish-body p{font-size:.92rem;}
+.dish-foot{display:flex;align-items:center;gap:.6rem;margin-top:.9rem;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;
+  font-size:.84rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:.2s;
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.like-btn.liked{background:rgba(192,135,47,.14);border-color:var(--gold);color:#8a5c12;}
+.save-btn{
+  margin-left:auto;border:none;background:none;color:var(--ink-soft);cursor:pointer;
+  font-size:.84rem;font-family:inherit;padding:.35rem .3rem;border-radius:8px;transition:.2s;
+}
+.save-btn:hover{color:var(--brand);}
+.save-btn.saved{color:var(--gold);font-weight:700;}
+.hidden{display:none!important;}
+.no-result{text-align:center;color:var(--ink-soft);padding:2rem;grid-column:1/-1;}
+
+/* 搜索 */
+.search-row{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem;}
+.search-box{position:relative;flex:1 1 260px;max-width:420px;}
+.search-box input{
+  width:100%;padding:.8rem 1rem .8rem 2.6rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-family:inherit;font-size:.94rem;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(15,107,92,.13);}
+.search-box svg{position:absolute;left:1rem;top:50%;transform:translateY(-50%);color:var(--ink-soft);}
+.hint{font-size:.85rem;color:var(--ink-soft);}
+
+/* 故事区 */
+.story-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;}
+.story-img{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);}
+.story-img img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+.timeline{list-style:none;margin:1.4rem 0 0;padding:0;border-left:2px solid rgba(15,107,92,.25);}
+.timeline li{position:relative;padding:0 0 1.3rem 1.5rem;}
+.timeline li::before{content:"";position:absolute;left:-7px;top:.5rem;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(192,135,47,.16);}
+.timeline b{color:var(--brand-deep);}
+.timeline span{display:block;font-size:.88rem;color:var(--ink-soft);}
+
+/* 路线 */
+.route-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem;}
+.route-item{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.15rem 1.3rem;
+  display:flex;gap:1rem;align-items:flex-start;transition:.22s;
+}
+.route-item:hover{border-color:rgba(15,107,92,.35);box-shadow:0 10px 26px rgba(8,70,61,.08);transform:translateX(3px);}
+.route-time{
+  flex:0 0 auto;background:rgba(15,107,92,.1);color:var(--brand-deep);
+  border-radius:10px;padding:.35rem .7rem;font-weight:700;font-size:.85rem;
+}
+.route-item p{margin:.2rem 0 0;font-size:.9rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:1.05rem 1.3rem;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:rgba(15,107,92,.05);}
+.faq-q .ico{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:0 0 auto;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.3rem;}
+.faq-a p{font-size:.93rem;color:var(--ink-soft);padding:.2rem 0 1.1rem;margin:0;}
+.faq-item.open .faq-a{max-height:340px;}
+.faq-item.open .ico{transform:rotate(45deg);}
+
+/* 评论区 */
+.comment-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem;}
+.comment-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem;}
+.comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;display:flex;gap:.9rem;}
+.avatar{
+  flex:0 0 auto;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand-light),var(--brand-deep));color:#fff;font-weight:700;
+}
+.comment b{font-size:.92rem;}
+.comment p{margin:.25rem 0 0;font-size:.9rem;color:var(--ink-soft);}
+.copy-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1rem;
+  font-family:inherit;font-size:.86rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.copy-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 60%,var(--brand-light));
+  color:#eef5f1;border-radius:26px;padding:clamp(2rem,5vw,3.4rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:0 24px 60px rgba(8,70,61,.3);
+}
+.subscribe h2{color:#fdfaf3;}
+.subscribe p{color:rgba(238,245,241,.86);}
+.subscribe-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.subscribe-form input{
+  flex:1 1 200px;padding:.85rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:.94rem;
+}
+.subscribe-form input::placeholder{color:rgba(255,255,255,.65);}
+.subscribe-form input:focus{outline:none;background:rgba(255,255,255,.22);border-color:var(--gold-soft);}
+.subscribe-form button{
+  background:var(--gold);border:none;color:#2a1b03;font-weight:800;border-radius:999px;
+  padding:.85rem 1.5rem;cursor:pointer;font-family:inherit;font-size:.94rem;transition:.2s;
+}
+.subscribe-form button:hover{background:var(--gold-soft);transform:translateY(-2px);}
+.form-msg{margin-top:.7rem;font-size:.87rem;color:var(--gold-soft);min-height:1.2em;}
+
+/* 页脚 */
+footer{background:#102a26;color:rgba(238,245,241,.8);margin-top:clamp(2rem,5vw,4rem);padding:clamp(2.4rem,5vw,4rem) 0 1.6rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+footer h4{color:#fdfaf3;font-size:.95rem;letter-spacing:.08em;margin-bottom:1rem;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem;}
+footer a{color:rgba(238,245,241,.78);}
+footer a:hover{color:var(--gold-soft);}
+.foot-bottom{
+  margin-top:2.6rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;color:rgba(238,245,241,.55);
+}
+.foot-desc{font-size:.92rem;color:rgba(238,245,241,.7);max-width:30em;}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(8,70,61,.35);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:.28s;z-index:60;font-size:1.1rem;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--brand-light);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#102a26;color:#fdfaf3;
+  padding:.75rem 1.4rem;border-radius:999px;font-size:.9rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:.3s;z-index:80;max-width:90vw;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* 模态 */
+.modal{
+  position:fixed;inset:0;background:rgba(16,42,38,.6);backdrop-filter:blur(4px);
+  display:grid;place-items:center;padding:1.2rem;z-index:90;opacity:0;visibility:hidden;transition:.25s;
+}
+.modal.show{opacity:1;visibility:visible;}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:480px;width:100%;padding:1.8rem;
+  box-shadow:0 30px 80px rgba(0,0,0,.3);transform:translateY(12px);transition:.25s;
+  max-height:88vh;overflow:auto;
+}
+.modal.show .modal-box{transform:translateY(0);}
+.modal-box h3{margin-bottom:.6rem;}
+.modal-box p{font-size:.93rem;color:var(--ink-soft);}
+.modal-close{
+  margin-top:1rem;background:var(--brand);color:#fff;border:none;border-radius:999px;
+  padding:.6rem 1.4rem;font-family:inherit;font-weight:700;cursor:pointer;
+}
+.modal-close:hover{background:var(--brand-light);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .subscribe{grid-template-columns:1fr;}
+  .hero-grid,.story-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .hero-badge{left:10px;bottom:-16px;}
+}
+@media (max-width:768px){
+  body{font-size:.96rem;}
+  .burger{display:flex;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 1.2rem 1rem;gap:.2rem;
+    display:none;box-shadow:0 18px 30px rgba(8,70,61,.1);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .6rem;border-radius:10px;}
+  .nav-cta{margin-top:.4rem;text-align:center;}
+  .g3,.g2{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .hero-stats div{flex:1 1 40%;}
+  .foot-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .foot-bottom{flex-direction:column;}
+  .hero-badge{position:static;margin-top:1rem;max-width:100%;}
+  .section{padding:2.4rem 0;}
+  .subscribe{border-radius:20px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="一吊探花 首页">
+      <span class="logo-mark" aria-hidden="true">探</span>
+      <span>一吊探花</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌源起</a></li>
+        <li><a href="#menu">巷子食单</a></li>
+        <li><a href="#craft">时令手作</a></li>
+        <li><a href="#route">城市漫游</a></li>
+        <li><a href="#voices">食客之声</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a class="nav-cta" href="#join">预约到店</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">岭南街巷 · 时令食单</span>
+        <h1 id="heroTitle">一吊探花</h1>
+        <p class="lead">
+          一吊铜钱，探尽好味。一吊探花从岭南老巷里的一间小食铺起步，
+          把街坊灶头的家常手艺、四时更替的鲜活食材，整理成一份可以慢慢读的食单。
+          这里没有浮夸的摆盘，只有被时间验证过的火候与分寸。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">翻开巷子食单</a>
+          <a class="btn btn-ghost" href="#route">看看今日漫游路线</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>8 年</b><span>深耕街巷食味</span></div>
+          <div><b>36 道</b><span>时令手作常备</span></div>
+          <div><b>12 条</b><span>城市漫游路线</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1200&q=80"
+             alt="一吊探花老巷食铺外的木桌与暖灯，食客围坐品尝巷子食单" width="1200" height="900" loading="eager">
+        <figcaption class="hero-badge">
+          <b>今日开档</b>
+          <small>老巷食铺 11:00 起灶<br>时令食单每日现做</small>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌源起 -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <span class="eyebrow">品牌源起</span>
+      <h2 id="aboutTitle">一吊钱起家的探花食铺</h2>
+      <div class="story-grid" style="margin-top:1.6rem">
+        <div class="story-img">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80"
+               alt="一吊探花店内木质长桌与青砖墙面，呈现岭南老巷食铺的朴素陈设" width="1000" height="800" loading="lazy">
+        </div>
+        <div>
+          <p>
+            旧时岭南巷口，一吊铜钱能换一碗热汤、两碟小菜。一吊探花的名字便由此而来：
+            用一吊钱的诚意，去探一城的好味。创始团队最初只是老巷里的一间食铺，
+            每天清晨去市场挑本地时蔬，午后慢火熬汤底，傍晚把当日食单写在小黑板上。
+          </p>
+          <p>
+            后来食客越来越多，一吊探花把这份「每日现做」的坚持做成了一套完整的食单体系：
+            按时令分门别类，把食材来源、火候要点与搭配建议一并写清，让第一次来的人也能点得明白、吃得踏实。
+          </p>
+          <ul class="timeline">
+            <li><b>2018 · 巷口起灶</b><span>一间小食铺，每日只做三样时令小菜。</span></li>
+            <li><b>2021 · 食单成形</b><span>整理出第一版巷子食单，按时令分为春、夏、秋、冬四辑。</span></li>
+            <li><b>2024 · 漫游路线</b><span>把食铺周边的老巷、骑楼与市集串成 12 条城市漫游路线。</span></li>
+            <li><b>2026 · 街区共灶</b><span>与街区手作人合作，开放时令手作体验与食味分享会。</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid g3" style="margin-top:2.6rem">
+        <article class="card">
+          <div class="card-num">01</div>
+          <h3>每日现做，不过夜</h3>
+          <p>食单随市场走，什么新鲜做什么。汤底当日熬、点心当日蒸，过了时辰就不上桌，这是最朴素的规矩。</p>
+        </article>
+        <article class="card">
+          <div class="card-num">02</div>
+          <h3>本地食材，知来处</h3>
+          <p>时蔬与河鲜多来自街区周边与近郊农人，进货单贴在厨房外，食客可以随时看到当天的来处。</p>
+        </article>
+        <article class="card">
+          <div class="card-num">03</div>
+          <h3>家常火候，讲分寸</h3>
+          <p>不追求重口，也不刻意清淡。咸甜之间留有余地，让不同口味的人都能找到自己的一筷子。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 巷子食单 -->
+  <section class="section" id="menu" aria-labelledby="menuTitle">
+    <div class="wrap">
+      <span class="eyebrow">巷子食单</span>
+      <h2 id="menuTitle">按时令翻页的探花食单</h2>
+      <p style="max-width:44em;color:var(--ink-soft)">
+        一吊探花的食单按季节与口味分类，点开不同标签，就能看到当日备好的菜品。
+        想找某一道，也可以直接搜一搜菜名或食材。
+      </p>
+
+      <div class="search-row" style="margin-top:1.4rem">
+        <div class="search-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+          <input type="search" id="dishSearch" placeholder="搜索菜名或食材，如：春笋、河鲜" aria-label="搜索食单中的菜品">
+        </div>
+        <span class="hint" id="searchHint">共 <b id="dishCount">9</b> 道菜可选</span>
+      </div>
+
+      <div class="filters" role="group" aria-label="食单分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="spring">春日鲜</button>
+        <button class="chip" data-filter="summer">夏夜爽</button>
+        <button class="chip" data-filter="autumn">秋收味</button>
+        <button class="chip" data-filter="winter">冬藏暖</button>
+      </div>
+
+      <div class="grid g3" id="dishGrid">
+
+        <article class="card dish" data-cat="spring" data-keywords="春笋 河鲜 清蒸">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80"
+               alt="一吊探花春日食单中的清蒸春笋配时蔬，盘中笋片与嫩绿菜叶相衬" width="800" height="500" loading="lazy">
+          <div class="dish-body">
+            <div class="dish-meta"><span>春日鲜</span><span>每日限做 30 份</span></div>
+            <h3>清蒸春笋河鲜</h3>
+            <p>取早春嫩笋与当日河鲜同蒸，只以少许盐与陈皮提味，吃的是笋的清甜和鱼肉的细嫩。</p>
+            <div class="dish-foot">
+              <button class="like-btn" data-count="46" aria-pressed="false">♡ 想尝 <span class="num">46</span></button>
+              <button class="save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card dish" data-cat="spring" data-keywords="艾草 青团 手作">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80"
+               alt="一吊探花手作艾草青团摆放在竹笼中，深绿团子透着艾草清香" width="800" height="500" loading="lazy">
+          <div class="dish-body">
+            <div class="dish-meta"><span>春日鲜</span><span>手作现蒸</span></div>
+            <h3>艾草青团</h3>
+            <p>艾草打汁揉入糯米粉，包入豆沙或芝麻，蒸熟后清香微苦，是春天最直接的味觉记忆。</p>
+            <div class="dish-foot">
+              <button class="like-btn" data-count="58" aria-pressed="false">♡ 想尝 <span class="num">58</span></button>
+              <button class="save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card dish" data-cat="summer" data-keywords="凉瓜 汤品 消暑">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80"
+               alt="一吊探花夏夜食单中的凉瓜排骨汤，清亮汤色配凉瓜与排骨" width="800" height="500" loading="lazy">
+          <div class="dish-body">
+            <div class="dish-meta"><span>夏夜爽</span><span>慢火两小时</span></div>
+            <h3>凉瓜排骨汤</h3>
+            <p>凉瓜去瓤后与排骨同煲，汤色清亮、入口回甘，是岭南人家夏日里最寻常的一盅消暑汤。</p>
+            <div class="dish-foot">
+              <button class="like-btn" data-count="39" aria-pressed="false">♡ 想尝 <span class="num">39</span></button>
+              <button class="save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card dish" data-cat="summer" data-keywords="凉拌 米线 酸辣">
+          <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80"
+               alt="一吊探花夏夜食单中的酸辣凉拌米线，青瓜丝与花生碎铺在米线上" width="800" height="500" loading="lazy">
+          <div class="dish-body">
+            <div class="dish-meta"><span>夏夜爽</span><span>现拌现吃</span></div>
+            <h3>酸辣凉拌米线</h3>
+            <p>米线过冷水，拌入青瓜丝、花生碎与自调酸辣汁，爽口开胃，适合闷热傍晚慢慢吃。</p>
+            <div class="dish-foot">
+              <button class="like-btn" data-count="64" aria-pressed="false">♡ 想尝 <span class="num">64</span></button>
+              <button class="save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card dish" data-cat="autumn" data-keywords="芋头 腊味 煲仔">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80"
+               alt="一吊探花秋收食单中的芋头腊味煲仔饭，砂锅内米饭与腊味泛着油光" width="800" height="500" loading="lazy">
+          <div class="dish-body">
+            <div class="dish-meta"><span>秋收味</span><span>砂锅现煲</span></div>
+            <h3>芋头腊味煲仔饭</h3>
+            <p>粉糯芋头与广式腊味铺在米上同煲，锅底结出一层薄脆饭焦，咸香里带一点芋头的甜。</p>
+            <div class="dish-foot">
+              <button class="like-btn" data-count="72" aria-pressed="false">♡ 想尝 <span class="num">72</span></button>
+              <button class="save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card dish" data-cat="autumn" data-keywords="板栗 鸡 焖">
+          <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=80"
+               alt="一吊探花秋收食单中的板栗焖鸡，深色砂锅中板栗与鸡块一同焖煮" width="800" height="500" loading="lazy">
+          <div class="dish-body">
+            <div class="dish-meta"><span>秋收味</span><span>当日焖制</span></div>
+            <h3>板栗焖鸡</h3>
+            <p>新收板栗与走地鸡小火慢焖，栗子吸足酱汁后绵密化口，鸡肉紧实不柴，是很下饭的一道。</p>
+            <div class="dish-foot">
+              <button class="like-btn" data-count="51" aria-pressed="false">♡ 想尝 <span class="num">51</span></button>
+              <button class="save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card dish" data-cat="winter" data-keywords="姜醋 猪脚 暖身">
+          <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=800&q=80"
+               alt="一吊探花冬藏食单中的姜醋猪脚，深色陶煲中猪脚与姜片在浓稠醋汁中" width="800" height="500" loading="lazy">
+          <div class="dish-body">
+            <div class="dish-meta"><span>冬藏暖</span><span>老醋慢炖</span></div>
+            <h3>姜醋猪脚</h3>
+            <p>老姜与甜醋同炖猪脚，酸香浓郁、胶质丰厚，冷天里吃上一碗，从胃里暖到指尖。</p>
+            <div class="dish-foot">
+              <button class="like-btn" data-count="67" aria-pressed="false">♡ 想尝 <span class="num">67</span></button>
+              <button class="save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card dish" data-cat="winter" data-keywords="砂锅粥 海鲜 夜宵">
+          <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=80"
+               alt="一吊探花冬藏食单中的砂锅海鲜粥，白粥中浮着鲜虾与贝类" width="800" height="500" loading="lazy">
+          <div class="dish-body">
+            <div class="dish-meta"><span>冬藏暖</span><span>现点现滚</span></div>
+            <h3>砂锅海鲜粥</h3>
+            <p>米粒煲至开花，再下当日鲜虾与贝类滚熟，粥底绵滑带鲜甜，是深夜档口最受欢迎的一锅。</p>
+            <div class="dish-foot">
+              <button class="like-btn" data-count="83" aria-pressed="false">♡ 想尝 <span class="num">83</span></button>
+              <button class="save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card dish" data-cat="spring" data-keywords="豆腐花 甜品 手作">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80"
+               alt="一吊探花手作豆腐花盛在青瓷碗中，淋上糖水撒少量桂花" width="800" height="500" loading="lazy">
+          <div class="dish-body">
+            <div class="dish-meta"><span>春日鲜</span><span>清晨现做</span></div>
+            <h3>桂花豆腐花</h3>
+            <p>黄豆现磨点卤，豆香干净，淋一勺糖水再撒些桂花，甜度克制，适合给一餐收个清爽的尾。</p>
+            <div class="dish-foot">
+              <button class="like-btn" data-count="44" aria-pressed="false">♡ 想尝 <span class="num">44</span></button>
+              <button class="save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="no-result hidden" id="noResult">没有找到对应菜品，换个关键词或点「全部」看看，一吊探花今日食单或许还有别的惊喜。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时令手作 -->
+  <section class="section" id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <span class="eyebrow">时令手作</span>
+      <h2 id="craftTitle">把灶头的手艺变成可参与的事</h2>
+      <p style="max-width:46em;color:var(--ink-soft)">
+        一吊探花的时令手作不是表演，而是把厨房里真正在用的手法拆开来讲。
+        从选料到火候，每场体验都围绕一种当季食材展开，做完就能坐下来吃掉自己的成果。
+      </p>
+      <div class="grid g2" style="margin-top:1.8rem">
+        <article class="card">
+          <h3>春 · 青团与艾草香</h3>
+          <p>从辨认艾草开始，处理、打汁、和面、包馅，一步步做出带清苦回甘的青团。适合亲子与朋友同行，约两小时。</p>
+        </article>
+        <article class="card">
+          <h3>夏 · 一盅汤的火候</h3>
+          <p>讲清楚凉瓜如何处理才不苦、排骨何时下锅、火候如何转，学完能在家复刻一盅岭南消暑汤。</p>
+        </article>
+        <article class="card">
+          <h3>秋 · 砂锅饭的饭焦</h3>
+          <p>水量、火序与听声辨火，是煲仔饭的关键。现场会演示三种火候下的饭焦差异，直接对比着吃。</p>
+        </article>
+        <article class="card">
+          <h3>冬 · 姜醋的时间</h3>
+          <p>老醋与姜的比例、炖煮时长如何影响口感，一锅姜醋猪脚从备料到入口，需要的其实是耐心。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 城市漫游 -->
+  <section class="section" id="route" aria-labelledby="routeTitle">
+    <div class="wrap">
+      <span class="eyebrow">城市漫游</span>
+      <h2 id="routeTitle">吃完一吊探花，沿着老巷走一段</h2>
+      <p style="max-width:46em;color:var(--ink-soft)">
+        食铺只是起点。我们把周边值得停留的老巷、骑楼、市集与手作铺串成半天到一天的漫游路线，
+        每条路线都与时令食单呼应，边走边吃，节奏不急。
+      </p>
+      <ul class="route-list" style="margin-top:1.6rem">
+        <li class="route-item">
+          <span class="route-time">上午</span>
+          <div>
+            <b>老巷早市线</b>
+            <p>从食铺出发步行八分钟到早市，看当日时蔬与河鲜如何被挑进厨房，再回店吃一份春日鲜套餐。</p>
+          </div>
+        </li>
+        <li class="route-item">
+          <span class="route-time">午后</span>
+          <div>
+            <b>骑楼手作线</b>
+            <p>沿骑楼老街探访三家手作铺，看竹编、陶器与老式饼模，途中在茶点铺歇脚吃一碟桂花豆腐花。</p>
+          </div>
+        </li>
+        <li class="route-item">
+          <span class="route-time">傍晚</span>
+          <div>
+            <b>河岸晚风线</b>
+            <p>沿河堤慢行至旧码头，看天色转暗。回程在食铺点一锅砂锅海鲜粥，把一天的行走收进一碗热粥里。</p>
+          </div>
+        </li>
+        <li class="route-item">
+          <span class="route-time">整日</span>
+          <div>
+            <b>四时食味线</b>
+            <p>一天走完春、夏、秋、冬四个食味节点，每站只吃一小份，适合第一次来、想一次读懂一吊探花的食客。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 食客之声 -->
+  <section class="section" id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <span class="eyebrow">食客之声</span>
+      <h2 id="voicesTitle">他们在一吊探花吃过什么</h2>
+      <p style="max-width:44em;color:var(--ink-soft)">以下为一吊探花食客的真实反馈整理，保留原本的口吻，只做了少量文字梳理。</p>
+
+      <div class="comment-bar" style="margin-top:1.4rem">
+        <button class="copy-btn" id="copyLink">复制本页链接</button>
+        <button class="copy-btn" id="openAuthor">品牌团队介绍</button>
+        <button class="copy-btn" id="openReport">反馈与建议</button>
+        <span class="hint">点击可查看说明</span>
+      </div>
+
+      <ul class="comment-list">
+        <li class="comment">
+          <span class="avatar" aria-hidden="true">林</span>
+          <div>
+            <b>林女士 · 常客</b>
+            <p>芋头腊味煲仔饭的饭焦是灵魂，芋头粉得来又不散。带外地朋友来吃了两次，回去都问店名怎么念。</p>
+          </div>
+        </li>
+        <li class="comment">
+          <span class="avatar" aria-hidden="true">周</span>
+          <div>
+            <b>周先生 · 美食记录者</b>
+            <p>喜欢这里的克制。凉瓜排骨汤没有用重料压苦味，喝得出食材本身的状态，对一家巷子食铺来说很难得。</p>
+          </div>
+        </li>
+        <li class="comment">
+          <span class="avatar" aria-hidden="true">陈</span>
+          <div>
+            <b>陈同学 · 手作体验参与者</b>
+            <p>青团那场体验从洗艾草开始，全程自己动手，做完当场蒸好吃掉，比买现成的有意思太多。</p>
+          </div>
+        </li>
+        <li class="comment">
+          <span class="avatar" aria-hidden="true">黄</span>
+          <div>
+            <b>黄先生 · 街区居民</b>
+            <p>晚上九点多下班路过，来一锅砂锅海鲜粥，滚烫地吃完再回家。这条巷子有它，夜里踏实不少。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">常见问答</span>
+      <h2 id="faqTitle">到店前你可能想知道</h2>
+      <div style="margin-top:1.4rem">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一吊探花需要提前预约吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>日常用餐建议提前一天预约，周末与节假日可提前两到三天。时令手作体验每场人数有限，需单独预约，可在「预约到店」处留下信息。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">食单会每天变化吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>食单以时令为骨架，四季各有主打，日常则随当日市场来货微调。墙上贴的进货单就是当天食单的依据，食客可以直接对照。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">适合带小孩或长辈一起吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>适合。店内大部分菜品口味温和，也有少盐少油的选项。手作体验设有亲子场次，长辈若有饮食禁忌，可提前告知店员调整。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">城市漫游路线怎么参加？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>漫游路线以自助为主，到店可领取一张当季路线小卡，按卡上的时间节点与店铺串门即可。部分路线含店内餐点，需在预约时说明。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以只买手作点心带走吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。青团、豆腐花等当日手作可打包带走，数量有限，建议当天上午到店或提前电话预留，售完即止。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 预约 / 订阅 -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="joinTitle">预约一吊探花的一桌时令味</h2>
+          <p>留下联系方式，我们会发送当季食单、手作场次与漫游路线提醒。每月一封，不打扰。</p>
+        </div>
+        <div>
+          <form class="subscribe-form" id="subForm" novalidate>
+            <input type="text" id="subInput" placeholder="输入手机号或邮箱" aria-label="输入手机号或邮箱预约">
+            <button type="submit">预约到店</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" style="color:#fdfaf3;margin-bottom:.9rem">
+          <span class="logo-mark" aria-hidden="true">探</span><span>一吊探花</span>
+        </div>
+        <p class="foot-desc">一吊铜钱，探尽好味。岭南街巷里的时令食单、手作体验与城市漫游，都从这里开始。</p>
+      </div>
+      <div>
+        <h4>逛一逛</h4>
+        <ul>
+          <li><a href="#about">品牌源起</a></li>
+          <li><a href="#menu">巷子食单</a></li>
+          <li><a href="#craft">时令手作</a></li>
+          <li><a href="#route">城市漫游</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解更多</h4>
+        <ul>
+          <li><a href="#voices">食客之声</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">预约到店</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>到店信息</h4>
+        <ul>
+          <li>老巷食铺 · 每日 11:00 起灶</li>
+          <li>时令手作 · 需提前预约</li>
+          <li>砂锅夜宵 · 至 22:30</li>
+          <li>咨询：hello@yidiaotanhua.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 一吊探花 · 保留所有权利</span>
+      <span>食单随季节更新，页面信息以到店当日为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">品牌团队介绍</h3>
+    <p id="modalText"></p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 食单筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var dishes = document.querySelectorAll('.dish');
+  var searchInput = document.getElementById('dishSearch');
+  var dishCount = document.getElementById('dishCount');
+  var noResult = document.getElementById('noResult');
+  var searchHint = document.getElementById('searchHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    dishes.forEach(function(d){
+      var catOk = currentCat === 'all' || d.dataset.cat === currentCat;
+      var key = (d.dataset.keywords || '') + ' ' + d.textContent.toLowerCase();
+      var searchOk = !q || key.toLowerCase().indexOf(q) > -1;
+      var show = catOk && searchOk;
+      d.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    dishCount.textContent = visible;
+    noResult.classList.toggle('hidden', visible !== 0);
+    if(q){
+      searchHint.innerHTML = '找到 <b>' + visible + '</b> 道相关菜品';
+    } else {
+      searchHint.innerHTML = '共 <b>' + visible + '</b> 道菜可选';
+    }
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentCat = c.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var base = parseInt(btn.dataset.count, 10);
+      var numEl = btn.querySelector('.num');
+      var n = liked ? base + 1 : base;
+      numEl.textContent = n;
+      btn.firstChild.textContent = liked ? '♥ 已想尝 ' : '♡ 想尝 ';
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的食单收藏' : '已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    var done = function(){ showToast('链接已复制，欢迎分享一吊探花'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，可手动复制地址栏链接');
+      });
+    } else {
+      var t = document.createElement('textarea');
+      t.value = url;
+      document.body.appendChild(t);
+      t.select();
+      try { document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，可手动复制地址栏链接'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 模态：作者信息 / 反馈 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  document.getElementById('openAuthor').addEventListener('click', function(){
+    openModal('品牌团队介绍',
+      '一吊探花的内容团队由店内主厨、食材采购与街区漫游策划组成。我们坚持把每日食单、食材来处与火候经验如实写下，也欢迎食客在评论区留下真实感受，帮助食单继续生长。');
+  });
+  document.getElementById('openReport').addEventListener('click', function(){
+    openModal('反馈与建议',
+      '发现菜品信息有误、希望补充忌口说明，或对某个流程有建议，可发邮件至 hello@yidiaotanhua.example，我们会在两个工作日内回复并同步到页面。');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var willOpen = !item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(x){
+        x.classList.remove('open');
+        x.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(willOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 预约表单 */
+  var subForm = document.getElementById('subForm');
+  var subInput = document.getElementById('subInput');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subInput.value.trim();
+    if(!v){
+      formMsg.textContent = '请先填写手机号或邮箱，方便我们回访确认。';
+      subInput.focus();
+      return;
+    }
+    var isPhone = /^1[3-9]\d{9}$/.test(v);
+    var isMail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!isPhone && !isMail){
+      formMsg.textContent = '格式似乎不对，请填写 11 位手机号或有效邮箱。';
+      subInput.focus();
+      return;
+    }
+    formMsg.textContent = '已收到预约信息，一吊探花会尽快与你确认到店时间。';
+    subInput.value = '';
+    showToast('预约信息已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+  </html>
